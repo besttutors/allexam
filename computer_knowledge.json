@@ -1,0 +1,656 @@
+{
+  "subject": "computer_knowledge",
+  "total": 50,
+  "questions": [
+    {
+      "id": "com_001",
+      "q": "CPU का पूरा नाम क्या है?",
+      "opts": [
+        "Computer Processing Unit",
+        "Central Processing Unit",
+        "Core Processing Unit",
+        "Central Program Unit"
+      ],
+      "ans": 1,
+      "exp": "CPU=Central Processing Unit — कंप्यूटर का 'मस्तिष्क'।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_002",
+      "q": "HTML का पूरा नाम?",
+      "opts": [
+        "HyperText Markup Language",
+        "Hyper Transfer Markup Language",
+        "High Text Making Language",
+        "HyperText Making Language"
+      ],
+      "ans": 0,
+      "exp": "HTML=HyperText Markup Language — वेब पेज बनाने की भाषा।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_003",
+      "q": "WWW का आविष्कार किसने किया?",
+      "opts": [
+        "टिम बर्नर्स-ली",
+        "बिल गेट्स",
+        "मार्क जुकरबर्ग",
+        "स्टीव जॉब्स"
+      ],
+      "ans": 0,
+      "exp": "Tim Berners-Lee ने 1989 में WWW का आविष्कार किया।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_004",
+      "q": "1 Byte में कितने Bits होते हैं?",
+      "opts": [
+        "4",
+        "8",
+        "2",
+        "16"
+      ],
+      "ans": 1,
+      "exp": "1 Byte=8 Bits — कंप्यूटर डेटा की मूल इकाई।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_005",
+      "q": "RAM का full form?",
+      "opts": [
+        "Read Access Memory",
+        "Rapid Access Memory",
+        "Remote Access Memory",
+        "Random Access Memory"
+      ],
+      "ans": 3,
+      "exp": "RAM=Random Access Memory — temporary storage जो बंद होने पर erase होती है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_006",
+      "q": "Internet की शुरुआत किस नाम से हुई?",
+      "opts": [
+        "BITNET",
+        "ARPANET",
+        "FIDONET",
+        "USENET"
+      ],
+      "ans": 1,
+      "exp": "Internet की शुरुआत 1969 में ARPANET (US Defense Dept.) से हुई।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_007",
+      "q": "MS Word में नया document खोलने की shortcut?",
+      "opts": [
+        "Ctrl+W",
+        "Ctrl+D",
+        "Ctrl+N",
+        "Ctrl+O"
+      ],
+      "ans": 2,
+      "exp": "Ctrl+N = New document खोलना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_008",
+      "q": "Binary में Decimal 10 का मान?",
+      "opts": [
+        "1100",
+        "0101",
+        "1001",
+        "1010"
+      ],
+      "ans": 3,
+      "exp": "10=8+2=1010 (binary)।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_009",
+      "q": "USB का full form?",
+      "opts": [
+        "Universal Serial Bus",
+        "Universal System Base",
+        "United System Bus",
+        "Unified Serial Base"
+      ],
+      "ans": 0,
+      "exp": "USB=Universal Serial Bus — standard data transfer interface।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_010",
+      "q": "Email में CC का मतलब?",
+      "opts": [
+        "Computer Copy",
+        "Closed Copy",
+        "Carbon Copy",
+        "Central Copy"
+      ],
+      "ans": 2,
+      "exp": "CC=Carbon Copy — अन्य लोगों को email की copy भेजना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_011",
+      "q": "PDF का full form?",
+      "opts": [
+        "Portable Document Format",
+        "Personal Data File",
+        "Primary Document File",
+        "Public Document Format"
+      ],
+      "ans": 0,
+      "exp": "PDF=Portable Document Format — किसी भी device पर same format।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_012",
+      "q": "Keyboard में function keys कितनी होती हैं?",
+      "opts": [
+        "10",
+        "15",
+        "12",
+        "8"
+      ],
+      "ans": 2,
+      "exp": "Standard keyboard में F1-F12 तक 12 function keys होती हैं।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_013",
+      "q": "Ctrl+Z shortcut किस काम आता है?",
+      "opts": [
+        "Undo",
+        "Copy",
+        "Paste",
+        "Save"
+      ],
+      "ans": 0,
+      "exp": "Ctrl+Z='Undo' — last action को reverse करता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_014",
+      "q": "IP address का full form?",
+      "opts": [
+        "Internal Protocol",
+        "Internet Port",
+        "Internet Protocol",
+        "Intranet Protocol"
+      ],
+      "ans": 2,
+      "exp": "IP=Internet Protocol — network पर devices की unique address।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_015",
+      "q": "Firewall का काम क्या है?",
+      "opts": [
+        "Files delete करना",
+        "Speed बढ़ाना",
+        "Screen save करना",
+        "Unauthorized access block करना"
+      ],
+      "ans": 3,
+      "exp": "Firewall network security system है जो unauthorized access monitor और block करता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_016",
+      "q": "MS Excel में cell address का format?",
+      "opts": [
+        "Row-Column जैसे 1A",
+        "नंबर से",
+        "अक्षर से",
+        "Column-Row जैसे A1"
+      ],
+      "ans": 3,
+      "exp": "Excel में cell address=Column letter+Row number जैसे A1, B2, C3।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_017",
+      "q": "ROM का full form?",
+      "opts": [
+        "Read Only Memory",
+        "Random Only Memory",
+        "Remote Only Memory",
+        "Read Original Memory"
+      ],
+      "ans": 0,
+      "exp": "ROM=Read Only Memory — permanent storage जो बंद होने पर erase नहीं होती।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_018",
+      "q": "Google का मुख्यालय कहाँ है?",
+      "opts": [
+        "Washington",
+        "New York",
+        "Mountain View, California",
+        "Texas"
+      ],
+      "ans": 2,
+      "exp": "Google का Googleplex headquarters Mountain View, California, USA में है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_019",
+      "q": "Computer Virus क्या है?",
+      "opts": [
+        "एक hardware",
+        "एक malicious software",
+        "एक database",
+        "एक operating system"
+      ],
+      "ans": 1,
+      "exp": "Computer Virus एक malicious software है जो खुद को replicate करता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_020",
+      "q": "MS PowerPoint किस काम आता है?",
+      "opts": [
+        "Spreadsheet",
+        "Presentation",
+        "Drawing",
+        "Database"
+      ],
+      "ans": 1,
+      "exp": "MS PowerPoint presentations बनाने के लिए use होता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_021",
+      "q": "1 GB में कितने MB होते हैं?",
+      "opts": [
+        "1000",
+        "512",
+        "1024",
+        "2048"
+      ],
+      "ans": 2,
+      "exp": "1 GB=1024 MB (binary system में)।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_022",
+      "q": "Ctrl+S किसके लिए है?",
+      "opts": [
+        "Select all",
+        "Save",
+        "Start",
+        "Stop"
+      ],
+      "ans": 1,
+      "exp": "Ctrl+S=Save — document को save करना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_023",
+      "q": "URL का full form?",
+      "opts": [
+        "Universal Resource Locator",
+        "United Resource Link",
+        "Uniform Resource Locator",
+        "Uniform Result Locator"
+      ],
+      "ans": 2,
+      "exp": "URL=Uniform Resource Locator — website का web address।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_024",
+      "q": "Operating System का उदाहरण?",
+      "opts": [
+        "Photoshop",
+        "MS Office",
+        "Google Chrome",
+        "Windows 11"
+      ],
+      "ans": 3,
+      "exp": "Windows 11 एक OS है — बाकी application software हैं।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_025",
+      "q": "WWW में 'W' का पहला full form?",
+      "opts": [
+        "Wide",
+        "World",
+        "Wireless",
+        "Web"
+      ],
+      "ans": 1,
+      "exp": "WWW=World Wide Web।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_026",
+      "q": "'Phishing' क्या है?",
+      "opts": [
+        "Fishing game",
+        "Virus",
+        "Antivirus",
+        "Online fraud by fake website"
+      ],
+      "ans": 3,
+      "exp": "Phishing = नकली website/email से users की personal info चुराना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_027",
+      "q": "Ctrl+A किसके लिए है?",
+      "opts": [
+        "Add",
+        "Select All",
+        "All delete",
+        "Alignment"
+      ],
+      "ans": 1,
+      "exp": "Ctrl+A=Select All — सभी content select करना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_028",
+      "q": "ALU का full form?",
+      "opts": [
+        "Arithmetic Linear Unit",
+        "Automatic Logic Unit",
+        "Arithmetic Logic Unit",
+        "Advanced Logic Unit"
+      ],
+      "ans": 2,
+      "exp": "ALU=Arithmetic Logic Unit — CPU का भाग जो calculations करता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_029",
+      "q": "Internet पर data किस format में transfer होता है?",
+      "opts": [
+        "Packets",
+        "Chunks",
+        "Files",
+        "Blocks"
+      ],
+      "ans": 0,
+      "exp": "Internet पर data 'packets' के रूप में transfer होता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_030",
+      "q": "'Malware' का full form?",
+      "opts": [
+        "Managing Software",
+        "Malicious Software",
+        "Main Software",
+        "Manual Software"
+      ],
+      "ans": 1,
+      "exp": "Malware=Malicious Software — harmful programs का सामूहिक नाम।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_031",
+      "q": "Excel में SUM formula का सही syntax?",
+      "opts": [
+        "=SUM(A1:A10)",
+        "=ADD(A1:A10)",
+        "=TOTAL(A1:A10)",
+        "SUM(A1:A10)"
+      ],
+      "ans": 0,
+      "exp": "Excel formula हमेशा '=' से शुरू होती है → =SUM(A1:A10)।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_032",
+      "q": "Hard Disk का data किसमें store होता है?",
+      "opts": [
+        "Magnetic platters",
+        "Flash chips",
+        "Optical disc",
+        "RAM"
+      ],
+      "ans": 0,
+      "exp": "Traditional HDD में data magnetic platters पर store होता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_033",
+      "q": "HTTPS में 'S' का मतलब?",
+      "opts": [
+        "System",
+        "Standard",
+        "Speed",
+        "Secure"
+      ],
+      "ans": 3,
+      "exp": "HTTPS=HyperText Transfer Protocol Secure — encrypted web connection।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_034",
+      "q": "'Cloud Computing' का मतलब?",
+      "opts": [
+        "मौसम विज्ञान",
+        "Sky technology",
+        "Internet पर data/services store करना",
+        "Weather software"
+      ],
+      "ans": 2,
+      "exp": "Cloud Computing = Internet के माध्यम से computing resources access करना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_035",
+      "q": "Mouse के दाएँ button को click करने से क्या होता है?",
+      "opts": [
+        "Delete होता है",
+        "Copy होता है",
+        "File open होती है",
+        "Context/shortcut menu खुलती है"
+      ],
+      "ans": 3,
+      "exp": "Right click से context menu (shortcut menu) खुलती है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_036",
+      "q": "'Bug' computing में क्या है?",
+      "opts": [
+        "Hardware part",
+        "एक कीड़ा",
+        "Software में error/defect",
+        "Internet virus"
+      ],
+      "ans": 2,
+      "exp": "Bug = software में error या defect जो program को गलत तरीके से काम कराता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_037",
+      "q": "Bluetooth की range लगभग कितनी होती है?",
+      "opts": [
+        "10 मीटर",
+        "50 मीटर",
+        "1 किमी",
+        "100 मीटर"
+      ],
+      "ans": 0,
+      "exp": "Standard Bluetooth की range लगभग 10 मीटर (Class 2 device) होती है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_038",
+      "q": "'Spam' email क्या होती है?",
+      "opts": [
+        "Important email",
+        "Unwanted/junk email",
+        "Official email",
+        "Personal email"
+      ],
+      "ans": 1,
+      "exp": "Spam = बिना माँगे आने वाली unwanted/junk email।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_039",
+      "q": "Computer की 'memory' किससे measure होती है?",
+      "opts": [
+        "Hertz",
+        "Pixels",
+        "Watts",
+        "Bytes"
+      ],
+      "ans": 3,
+      "exp": "Computer memory Bytes (KB, MB, GB, TB) में measure होती है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_040",
+      "q": "'Screenshot' लेने की Windows shortcut?",
+      "opts": [
+        "Win+PrtScn",
+        "Alt+F4",
+        "Ctrl+P",
+        "Ctrl+S"
+      ],
+      "ans": 0,
+      "exp": "Windows में Win+PrtScn से screenshot लेकर Pictures/Screenshots में save होती है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_041",
+      "q": "'Encryption' का मतलब?",
+      "opts": [
+        "Data delete करना",
+        "Data copy करना",
+        "Data को code में बदलना",
+        "Data compress करना"
+      ],
+      "ans": 2,
+      "exp": "Encryption = data को ऐसे format में बदलना जो unauthorized person न पढ़ सके।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_042",
+      "q": "Android किसने बनाया?",
+      "opts": [
+        "Samsung",
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
+      "ans": 1,
+      "exp": "Android OS Google ने develop किया है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_043",
+      "q": "'Wi-Fi' का full form?",
+      "opts": [
+        "Wide Frequency",
+        "Wireless Fidelity",
+        "Wire Free",
+        "Wireless Frequency"
+      ],
+      "ans": 1,
+      "exp": "Wi-Fi=Wireless Fidelity — wireless local area networking technology।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_044",
+      "q": "Facebook के संस्थापक कौन हैं?",
+      "opts": [
+        "जैक डोर्सी",
+        "एलन मस्क",
+        "मार्क जुकरबर्ग",
+        "स्टीव जॉब्स"
+      ],
+      "ans": 2,
+      "exp": "Mark Zuckerberg ने 2004 में Harvard में Facebook की शुरुआत की।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_045",
+      "q": "'Download' और 'Upload' में क्या अंतर है?",
+      "opts": [
+        "Upload=Internet से लेना",
+        "कोई अंतर नहीं",
+        "दोनों same हैं",
+        "Download=Internet से लेना, Upload=Internet पर देना"
+      ],
+      "ans": 3,
+      "exp": "Download=Internet से device पर data लाना; Upload=Device से Internet पर data भेजना।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_046",
+      "q": "Linux किस प्रकार का OS है?",
+      "opts": [
+        "Open Source",
+        "Commercial",
+        "Closed Source",
+        "Proprietary"
+      ],
+      "ans": 0,
+      "exp": "Linux एक open-source operating system है — free में use और modify किया जा सकता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_047",
+      "q": "'Cursor' क्या है?",
+      "opts": [
+        "Screen पर moving pointer",
+        "Computer का part",
+        "Keyboard का button",
+        "Mouse का हिस्सा"
+      ],
+      "ans": 0,
+      "exp": "Cursor screen पर वह flashing pointer/indicator है जो mouse position या typing position दिखाता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_048",
+      "q": "QR Code का full form?",
+      "opts": [
+        "Quick Read Code",
+        "Query Response Code",
+        "Quick Response Code",
+        "Quite Random Code"
+      ],
+      "ans": 2,
+      "exp": "QR=Quick Response — 2D barcode जिसे smartphone camera से scan किया जाता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_049",
+      "q": "'Recycle Bin' में क्या होता है?",
+      "opts": [
+        "Installed programs",
+        "Deleted files temporarily",
+        "Internet history",
+        "System files"
+      ],
+      "ans": 1,
+      "exp": "Recycle Bin में temporarily deleted files रहती हैं जिन्हें restore किया जा सकता है।",
+      "subject": "Computer"
+    },
+    {
+      "id": "com_050",
+      "q": "Ctrl+F किसके लिए है?",
+      "opts": [
+        "Format",
+        "Full screen",
+        "File open",
+        "Find/Search"
+      ],
+      "ans": 3,
+      "exp": "Ctrl+F=Find — document या webpage में text search करना।",
+      "subject": "Computer"
+    }
+  ]
+}

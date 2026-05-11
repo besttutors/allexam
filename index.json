@@ -1,0 +1,101 @@
+{
+  "title": "CUET Arts MCQ Question Bank",
+  "subjects": [
+    {
+      "file": "arts_culture.json",
+      "subject": "कला एवं संस्कृति",
+      "total": 50
+    },
+    {
+      "file": "computer_knowledge.json",
+      "subject": "computer_knowledge",
+      "total": 50
+    },
+    {
+      "file": "current_affairs.json",
+      "subject": "Current Affairs",
+      "total": 50
+    },
+    {
+      "file": "economics.json",
+      "subject": "अर्थशास्त्र",
+      "total": 50
+    },
+    {
+      "file": "english_grammar.json",
+      "subject": "english_grammar",
+      "total": 50
+    },
+    {
+      "file": "english_vocabulary.json",
+      "subject": "English Vocabulary",
+      "total": 50
+    },
+    {
+      "file": "environment.json",
+      "subject": "पर्यावरण",
+      "total": 50
+    },
+    {
+      "file": "general_knowledge.json",
+      "subject": "general_knowledge",
+      "total": 49
+    },
+    {
+      "file": "geography.json",
+      "subject": "geography",
+      "total": 50
+    },
+    {
+      "file": "hindi.json",
+      "subject": "हिंदी",
+      "total": 50
+    },
+    {
+      "file": "history.json",
+      "subject": "history",
+      "total": 50
+    },
+    {
+      "file": "legal_studies.json",
+      "subject": "Legal Studies",
+      "total": 50
+    },
+    {
+      "file": "logical_reasoning.json",
+      "subject": "logical_reasoning",
+      "total": 50
+    },
+    {
+      "file": "mathematics.json",
+      "subject": "Mathematics",
+      "total": 50
+    },
+    {
+      "file": "physical_education.json",
+      "subject": "Physical Education",
+      "total": 50
+    },
+    {
+      "file": "polity.json",
+      "subject": "polity",
+      "total": 50
+    },
+    {
+      "file": "psychology.json",
+      "subject": "मनोविज्ञान",
+      "total": 50
+    },
+    {
+      "file": "sociology.json",
+      "subject": "समाजशास्त्र",
+      "total": 50
+    },
+    {
+      "file": "world_history.json",
+      "subject": "World History",
+      "total": 50
+    }
+  ],
+  "total_unique_questions": 949
+}

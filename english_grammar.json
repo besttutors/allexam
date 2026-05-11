@@ -1,0 +1,656 @@
+{
+  "subject": "english_grammar",
+  "total": 50,
+  "questions": [
+    {
+      "id": "eng_001",
+      "q": "Choose the correct sentence:",
+      "opts": [
+        "She don't like coffee.",
+        "She didn't likes coffee.",
+        "She not like coffee.",
+        "She doesn't like coffee."
+      ],
+      "ans": 3,
+      "exp": "Third person singular (she/he/it) के साथ present tense negative में 'doesn't' लगता है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_002",
+      "q": "The plural of 'ox' is:",
+      "opts": [
+        "oxs",
+        "oxes",
+        "ox",
+        "oxen"
+      ],
+      "ans": 3,
+      "exp": "'Ox' का irregular plural 'oxen' है — जैसे child→children।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_003",
+      "q": "Passive voice of 'Ram ate the apple':",
+      "opts": [
+        "The apple was eaten by Ram.",
+        "The apple is eaten by Ram.",
+        "Ram was eaten by apple.",
+        "The apple ate Ram."
+      ],
+      "ans": 0,
+      "exp": "Active→Passive: subject-object swap, was/were + past participle।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_004",
+      "q": "Synonym of 'benevolent':",
+      "opts": [
+        "angry",
+        "kind",
+        "selfish",
+        "cruel"
+      ],
+      "ans": 1,
+      "exp": "'Benevolent' = well-wishing, kind — synonym है 'kind'।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_005",
+      "q": "Correct spelling:",
+      "opts": [
+        "acomodation",
+        "accommodation",
+        "accomodation",
+        "acommodation"
+      ],
+      "ans": 1,
+      "exp": "सही spelling है 'accommodation' — double 'c' और double 'm'।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_006",
+      "q": "Fear of water is called:",
+      "opts": [
+        "hydrophobia",
+        "acrophobia",
+        "xenophobia",
+        "claustrophobia"
+      ],
+      "ans": 0,
+      "exp": "Hydrophobia = fear of water (hydro=water, phobia=fear)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_007",
+      "q": "The comparative degree of 'good' is:",
+      "opts": [
+        "more good",
+        "gooder",
+        "better",
+        "best"
+      ],
+      "ans": 2,
+      "exp": "'Good' का irregular comparative 'better' और superlative 'best' है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_008",
+      "q": "Antonym of 'ancient':",
+      "opts": [
+        "historical",
+        "old",
+        "modern",
+        "medieval"
+      ],
+      "ans": 2,
+      "exp": "'Ancient' (बहुत पुराना) का antonym 'modern' (नया/आधुनिक) है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_009",
+      "q": "'Quickly' is what kind of word?",
+      "opts": [
+        "adjective",
+        "preposition",
+        "adverb",
+        "conjunction"
+      ],
+      "ans": 2,
+      "exp": "'Quickly' एक adverb है जो verb को modify करता है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_010",
+      "q": "Idiom 'spill the beans' means:",
+      "opts": [
+        "waste food",
+        "buy vegetables",
+        "cook beans",
+        "reveal a secret"
+      ],
+      "ans": 3,
+      "exp": "'Spill the beans' = किसी गुप्त बात को अनजाने में बता देना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_011",
+      "q": "'Omnivore' eats:",
+      "opts": [
+        "both plants and meat",
+        "neither",
+        "only meat",
+        "only plants"
+      ],
+      "ans": 0,
+      "exp": "Omnivore = दोनों पौधे और मांस खाने वाला (omni=all)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_012",
+      "q": "Past tense of 'go' is:",
+      "opts": [
+        "goed",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "ans": 2,
+      "exp": "'Go' का irregular past tense 'went' है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_013",
+      "q": "Fill in: He _____ to school every day.",
+      "opts": [
+        "going",
+        "gone",
+        "goes",
+        "go"
+      ],
+      "ans": 2,
+      "exp": "He/she/it के साथ present tense में 'goes' लगता है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_014",
+      "q": "'Bibliophile' means:",
+      "opts": [
+        "art lover",
+        "sports lover",
+        "music lover",
+        "book lover"
+      ],
+      "ans": 3,
+      "exp": "Bibliophile = book lover (biblio=book, phile=lover)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_015",
+      "q": "Meaning of 'Ephemeral':",
+      "opts": [
+        "Eternal",
+        "Long-lasting",
+        "Short-lived",
+        "Ancient"
+      ],
+      "ans": 2,
+      "exp": "'Ephemeral' = बहुत कम समय तक रहने वाला (short-lived)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_016",
+      "q": "One word for 'Rule by the people':",
+      "opts": [
+        "Monarchy",
+        "Democracy",
+        "Oligarchy",
+        "Theocracy"
+      ],
+      "ans": 1,
+      "exp": "Democracy = जनता का शासन (demos=people, kratos=rule)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_017",
+      "q": "'Laconic' means:",
+      "opts": [
+        "Very emotional",
+        "Using few words",
+        "Very talkative",
+        "Very loud"
+      ],
+      "ans": 1,
+      "exp": "'Laconic' = कम शब्दों में बहुत कुछ कहना (terse/brief)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_018",
+      "q": "Antonym of 'Benign':",
+      "opts": [
+        "Gentle",
+        "Kind",
+        "Malignant",
+        "Harmless"
+      ],
+      "ans": 2,
+      "exp": "'Malignant' (हानिकारक/घातक) 'Benign' (सौम्य/हानिरहित) का antonym है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_019",
+      "q": "Which sentence is correct?",
+      "opts": [
+        "Neither of them are ready.",
+        "Neither of them is ready.",
+        "Neither of them been ready.",
+        "Neither of them were ready."
+      ],
+      "ans": 1,
+      "exp": "'Neither' singular subject है, इसलिए singular verb 'is' आता है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_020",
+      "q": "'Beat around the bush' means:",
+      "opts": [
+        "Garden work",
+        "Hit a bush",
+        "Walk in forest",
+        "Avoid the main topic"
+      ],
+      "ans": 3,
+      "exp": "'Beat around the bush' = मुद्दे से बचकर घुमावदार बात करना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_021",
+      "q": "'Verbose' means:",
+      "opts": [
+        "Very smart",
+        "Very silent",
+        "Very rude",
+        "Using too many words"
+      ],
+      "ans": 3,
+      "exp": "'Verbose' = जरूरत से ज्यादा शब्दों का प्रयोग करने वाला।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_022",
+      "q": "Synonym of 'Eloquent':",
+      "opts": [
+        "Silent",
+        "Confused",
+        "Dumb",
+        "Articulate"
+      ],
+      "ans": 3,
+      "exp": "'Eloquent' = fluent and persuasive speaker — synonym 'articulate'।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_023",
+      "q": "'The children played in the park.' — Identify the verb:",
+      "opts": [
+        "played",
+        "children",
+        "the",
+        "park"
+      ],
+      "ans": 0,
+      "exp": "'Played' क्रिया (verb) है जो action बताती है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_024",
+      "q": "Which is a coordinating conjunction?",
+      "opts": [
+        "since",
+        "but",
+        "because",
+        "although"
+      ],
+      "ans": 1,
+      "exp": "'But' एक coordinating conjunction है (FANBOYS: For, And, Nor, But, Or, Yet, So)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_025",
+      "q": "Correct use of apostrophe:",
+      "opts": [
+        "The dog's bone",
+        "The dogs bone",
+        "The dogs' bone's",
+        "The dog's bone's"
+      ],
+      "ans": 0,
+      "exp": "'The dog's bone' — singular possession के लिए 's।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_026",
+      "q": "'Fortnight' means:",
+      "opts": [
+        "One month",
+        "Two months",
+        "Two weeks",
+        "One week"
+      ],
+      "ans": 2,
+      "exp": "'Fortnight' = दो सप्ताह (14 दिन) का समय।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_027",
+      "q": "Direct to Indirect: He said, 'I am happy.'",
+      "opts": [
+        "He said that he was happy.",
+        "He told that he is happy.",
+        "He said that I am happy.",
+        "He said he is happy."
+      ],
+      "ans": 0,
+      "exp": "Direct→Indirect: 'am'→'was', 'I'→'he', comma+quotes हटाकर 'that' लगाते हैं।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_028",
+      "q": "Meaning of prefix 'mis-' in 'misunderstand':",
+      "opts": [
+        "again",
+        "before",
+        "wrongly",
+        "against"
+      ],
+      "ans": 2,
+      "exp": "Prefix 'mis-' = wrongly/badly (जैसे mistake, mislead, misuse)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_029",
+      "q": "'Serendipity' means:",
+      "opts": [
+        "Hard work",
+        "Sadness",
+        "Finding good things by accident",
+        "Planned success"
+      ],
+      "ans": 2,
+      "exp": "'Serendipity' = संयोग से कुछ अच्छा मिल जाना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_030",
+      "q": "Which word is an abstract noun?",
+      "opts": [
+        "freedom",
+        "table",
+        "dog",
+        "river"
+      ],
+      "ans": 0,
+      "exp": "'Freedom' abstract noun है — इसे देखा/छुआ नहीं जा सकता।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_031",
+      "q": "'Once in a blue moon' means:",
+      "opts": [
+        "Every night",
+        "During full moon",
+        "Rarely",
+        "Every month"
+      ],
+      "ans": 2,
+      "exp": "'Once in a blue moon' = बहुत कम बार, शायद ही कभी।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_032",
+      "q": "Plural of 'phenomenon':",
+      "opts": [
+        "phenomena",
+        "phenomenons",
+        "phenomenas",
+        "phenomenon"
+      ],
+      "ans": 0,
+      "exp": "'Phenomenon' का plural 'phenomena' है (Greek origin)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_033",
+      "q": "Fill in: The news _____ disturbing.",
+      "opts": [
+        "is",
+        "were",
+        "are",
+        "have"
+      ],
+      "ans": 0,
+      "exp": "'News' singular noun है इसलिए singular verb 'is' आता है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_034",
+      "q": "'Altruistic' means:",
+      "opts": [
+        "Greedy",
+        "Selfish",
+        "Unselfish/caring for others",
+        "Lazy"
+      ],
+      "ans": 2,
+      "exp": "'Altruistic' = दूसरों की भलाई के लिए निःस्वार्थ भाव से काम करना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_035",
+      "q": "Which sentence uses 'their' correctly?",
+      "opts": [
+        "Their going to the market.",
+        "There bags are there.",
+        "They left their bags.",
+        "Them bags are their."
+      ],
+      "ans": 2,
+      "exp": "'Their' = possessive pronoun (किसी का/की) — 'They left their bags.'",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_036",
+      "q": "'Pyrexia' is the medical term for:",
+      "opts": [
+        "Cough",
+        "Fever",
+        "Headache",
+        "Cold"
+      ],
+      "ans": 1,
+      "exp": "'Pyrexia' = बुखार (fever) का medical/scientific term।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_037",
+      "q": "Voice: 'The letter was written by Ravi.' This is:",
+      "opts": [
+        "Imperative",
+        "Interrogative",
+        "Passive voice",
+        "Active voice"
+      ],
+      "ans": 2,
+      "exp": "'was written by' — यह passive voice की structure है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_038",
+      "q": "'Quintessential' means:",
+      "opts": [
+        "Not important",
+        "Very ordinary",
+        "Slightly different",
+        "The most perfect example"
+      ],
+      "ans": 3,
+      "exp": "'Quintessential' = किसी चीज का सबसे उत्कृष्ट/आदर्श उदाहरण।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_039",
+      "q": "Correct sentence:",
+      "opts": [
+        "I have go there.",
+        "I have went there.",
+        "I gone there.",
+        "I have gone there."
+      ],
+      "ans": 3,
+      "exp": "Present perfect = have/has + past participle → 'I have gone there.'",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_040",
+      "q": "'Melancholy' means:",
+      "opts": [
+        "Great joy",
+        "Extreme anger",
+        "Deep sadness",
+        "Very happy"
+      ],
+      "ans": 2,
+      "exp": "'Melancholy' = गहरी उदासी, विषाद।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_041",
+      "q": "'Anthropology' is the study of:",
+      "opts": [
+        "Stars",
+        "Animals",
+        "Humans",
+        "Plants"
+      ],
+      "ans": 2,
+      "exp": "Anthropology = मानव जाति, उसकी संस्कृति और विकास का अध्ययन।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_042",
+      "q": "Antonym of 'Loquacious':",
+      "opts": [
+        "Talkative",
+        "Expressive",
+        "Reticent/Silent",
+        "Loud"
+      ],
+      "ans": 2,
+      "exp": "'Loquacious' (बहुत बोलने वाला) का antonym 'reticent' (मितभाषी) है।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_043",
+      "q": "'She is taller than ___ .'",
+      "opts": [
+        "I",
+        "mine",
+        "me",
+        "myself"
+      ],
+      "ans": 0,
+      "exp": "Comparisons में subject pronoun आता है — 'taller than I (am)'।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_044",
+      "q": "'Euphemism' is:",
+      "opts": [
+        "An exaggeration",
+        "A metaphor",
+        "A mild word for something unpleasant",
+        "A harsh word"
+      ],
+      "ans": 2,
+      "exp": "Euphemism = किसी अप्रिय/कठोर बात को नरम शब्दों में कहना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_045",
+      "q": "The suffix '-ology' means:",
+      "opts": [
+        "study of",
+        "against",
+        "love of",
+        "fear of"
+      ],
+      "ans": 0,
+      "exp": "'-ology' = किसी विषय का अध्ययन (biology, psychology, geology)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_046",
+      "q": "'Gregarious' means:",
+      "opts": [
+        "Sociable/enjoying company",
+        "Very shy",
+        "Very aggressive",
+        "Loving solitude"
+      ],
+      "ans": 0,
+      "exp": "'Gregarious' = सामाजिक, लोगों के साथ रहना पसंद करने वाला।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_047",
+      "q": "Fill in: Neither Rahul nor his brothers _____ responsible.",
+      "opts": [
+        "are",
+        "was",
+        "were",
+        "is"
+      ],
+      "ans": 0,
+      "exp": "'Neither...nor' में verb closer subject के अनुसार — 'brothers are' plural।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_048",
+      "q": "'Cogent' means:",
+      "opts": [
+        "Clear and convincing",
+        "Irrelevant",
+        "Confusing",
+        "Weak argument"
+      ],
+      "ans": 0,
+      "exp": "'Cogent' = स्पष्ट, तर्कसंगत और विश्वसनीय (argument)।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_049",
+      "q": "Correct preposition: She is good ___ mathematics.",
+      "opts": [
+        "at",
+        "for",
+        "in",
+        "on"
+      ],
+      "ans": 0,
+      "exp": "'Good at' — किसी skill/subject में अच्छा होना।",
+      "subject": "English Grammar"
+    },
+    {
+      "id": "eng_050",
+      "q": "'Sycophant' means:",
+      "opts": [
+        "A flatterer",
+        "A leader",
+        "A scholar",
+        "A brave person"
+      ],
+      "ans": 0,
+      "exp": "'Sycophant' = चापलूस व्यक्ति, खुशामदी।",
+      "subject": "English Grammar"
+    }
+  ]
+}
